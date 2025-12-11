@@ -1,0 +1,29 @@
+package com.ilham.Personnage;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+public class PersonnageTest {
+   Orientation monPersonnage ;
+   /* TestTourner1fois()->"est"
+   TestTourner2fois()->"sud"
+   TestTourner3fois()->"ouest"
+   TestTourner4fois()->"nord"
+    */
+    @Test
+    public void TestTourner1fois(){
+        String result = monPersonnage.tourner(1);
+        assertEquals("EST", result, "retourne1 fois  : EST");
+    }
+    @BeforeEach
+    void setUp() {
+        monPersonnage=new Orientation();
+    }
+    @AfterEach
+    void tearDown() {
+        monPersonnage=null;
+    }
+}
+
