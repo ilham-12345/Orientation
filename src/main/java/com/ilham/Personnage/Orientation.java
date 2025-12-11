@@ -6,7 +6,8 @@ public class Orientation {
         orient="Nord";
     }
     public String tourner(int nb){
-        if(nb==1) return "EST";
-        return "SUD";
+        if(nb>2) return "OUEST";
+        else if(nb>1)return "SUD";
+        return "EST";
     }
 }

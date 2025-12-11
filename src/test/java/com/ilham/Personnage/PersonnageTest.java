@@ -22,6 +22,11 @@ public class PersonnageTest {
         String result = monPersonnage.tourner(2);
         assertEquals("SUD", result, "retourne2 fois  : SUD");
     }
+    @Test
+    public void TestTourner3fois(){
+        String result = monPersonnage.tourner(3);
+        assertEquals("OUEST", result, "retourne3 fois  :OUEST");
+    }
 
     @BeforeEach
     void setUp() {
