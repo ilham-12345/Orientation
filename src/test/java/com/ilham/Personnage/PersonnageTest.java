@@ -17,6 +17,12 @@ public class PersonnageTest {
         String result = monPersonnage.tourner(1);
         assertEquals("EST", result, "retourne1 fois  : EST");
     }
+    @Test
+    public void TestTourner2fois(){
+        String result = monPersonnage.tourner(2);
+        assertEquals("SUD", result, "retourne2 fois  : SUD");
+    }
+
     @BeforeEach
     void setUp() {
         monPersonnage=new Orientation();
