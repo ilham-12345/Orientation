@@ -30,7 +30,11 @@ public class PersonnageTest {
         String result = monPersonnage.tourner(3);
         assertEquals("OUEST", result, "retourne3 fois  :OUEST");
     }
-
+    @Test
+    public void TestTourner4fois(){
+        String result = monPersonnage.tourner(4);
+        assertEquals("NORD", result, "retourne4 fois:NORD");
+}
     @BeforeEach
     void setUp() {
         monPersonnage=new Orientation();
